@@ -1,0 +1,41 @@
+# 🎵 Music Player
+
+A modern and responsive Music Player built using **HTML, CSS, and JavaScript** as part of the **CodeAlpha Frontend Development Internship**.
+
+## 🚀 Live Demo
+https://code-alpha-music-player-liart-one.vercel.app/
+
+## 📂 GitHub Repository
+https://github.com/swagath09/codealpha_tasks/tree/main/CodeAlpha_Music_Player
+
+## 📌 Features
+
+- Beautiful Modern UI
+- Responsive Design
+- Play/Pause Controls
+- Previous & Next Controls
+- Playlist
+- Progress Bar
+- Volume Control
+- Shuffle Mode
+- Repeat Mode
+- Keyboard Shortcuts
+- Album Artwork
+- Animated UI Elements
+
+> **Note:** This project currently demonstrates the frontend interface and player interactions.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+
+## 👨‍💻 Developed By
+
+**Swagath Yadav**
+
+---
+
+Made with ❤️ during the CodeAlpha Frontend Development Internship.
